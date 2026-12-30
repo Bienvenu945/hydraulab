@@ -11,3 +11,14 @@ pre { overflow-x: auto; font-size: .72rem; }
 table { width: 100%; border-collapse: collapse; font-size: .85rem; }
 td, th { border-bottom: 1px solid #3a5a82; padding: .35rem; text-align: left; }
 .alerte { color: #ffb4a2; }
+.atelier { display: flex; flex-direction: column; height: 100dvh; }
+.barre { display: flex; flex-wrap: wrap; gap: .25rem; padding: .25rem; }
+.barre > * { width: auto; margin: 0; }
+.atelier p { margin: .25rem .5rem; font-size: .85rem; }
+.canevas { flex: 1; min-height: 0; }
+.bloc { width: 100px; height: 80px; display: grid; place-items: center; text-align: center; font-size: .75rem; background: #1a3152; border: 2px solid #a9bbd1; border-radius: 4px; }
+.bloc.choisi { border-color: var(--accent); border-style: dashed; }
+.bloc .react-flow__handle { width: 20px; height: 20px; }
+.port { position: absolute; inset: 0; display: grid; place-items: center; font-size: .55rem; color: #000; pointer-events: none; }
+summary { min-height: 44px; display: list-item; padding: 0 .5rem; line-height: 44px; }
+input:not([type]) { min-height: 44px; font: inherit; }
