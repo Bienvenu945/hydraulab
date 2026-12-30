@@ -3,3 +3,11 @@ body { margin: 0; background: var(--fond); color: var(--texte); }
 main { max-width: 36rem; margin: 0 auto; padding: 2rem 1.25rem; }
 h1 { border-bottom: 3px solid var(--accent); padding-bottom: .5rem; }
 .etat { color: var(--discret); }
+button, select { display: block; width: 100%; min-height: 44px; margin: .4rem 0; padding: .5rem .75rem; font: inherit; text-align: left; color: var(--texte); background: #1a3152; border: 1px solid #3a5a82; border-radius: 6px; }
+button:disabled { opacity: .65; }
+:focus-visible { outline: 3px solid var(--accent); }
+label { display: block; min-height: 44px; margin: .5rem 0; }
+pre { overflow-x: auto; font-size: .72rem; }
+table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+td, th { border-bottom: 1px solid #3a5a82; padding: .35rem; text-align: left; }
+.alerte { color: #ffb4a2; }
